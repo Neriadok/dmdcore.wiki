@@ -9,7 +9,8 @@ Every JS Developer is just a fashion victim so for DMD Core mainstream technolog
 Variation branches are incremental modifications which modifies base core including other functionality.
 
 This are the variations:
-* Firebase Login (ongoing)
-* SQL ORM (todo)
-* Mui (todo)
-* Firebase Deploy (todo)
+* [variation/helloworld](https://github.com/Neriadok/dmdcore/tree/variation/helloworld)
+* (ongoing) [variation/firebase-login](https://github.com/Neriadok/dmdcore/tree/variation/firebase-login)
+* (todo) SQL ORM
+* (todo) Mui
+* (todo) Firebase Deploy
