@@ -10,7 +10,7 @@ Variation branches are incremental modifications which modifies base core includ
 
 This are the variations:
 * [helloworld](https://github.com/Neriadok/dmdcore/tree/variation/helloworld)
-* [firebase-login (ongoing)](https://github.com/Neriadok/dmdcore/tree/variation/firebase-login)
-* sql-orm (todo)
+* [firebase-login](https://github.com/Neriadok/dmdcore/tree/variation/firebase-login)
+* [sql-orm (ongoing)](https://github.com/Neriadok/dmdcore/tree/variation/firebase-login)
 * Mui (todo)
 * Firebase Deploy (todo)
