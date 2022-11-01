@@ -1,0 +1,15 @@
+![dmdcore](https://github.com/Neriadok/dmdcore/blob/master/client/src/logo.png)
+
+# DMD Core framework
+Based on KISS philosophy, this thin framework use just TypeScript for every thing (Frontend, Backend and Testing).
+
+Every JS Developer is just a fashion victim so for DMD Core mainstream technologies as React and Express where chosen. The more is it used, the more is it tested.
+
+# Variation Branches
+Variation branches are incremental modifications which modifies base core including other functionality.
+
+This are the variations:
+* Firebase Login (ongoing)
+* SQL ORM (todo)
+* Mui (todo)
+* Firebase Deploy (todo)
