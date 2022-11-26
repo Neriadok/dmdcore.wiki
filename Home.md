@@ -12,5 +12,6 @@ This are the variations:
 * [helloworld](https://github.com/Neriadok/dmdcore/tree/variation/helloworld)
 * [firebase-login](https://github.com/Neriadok/dmdcore/tree/variation/firebase-login)
 * [sql-orm](https://github.com/Neriadok/dmdcore/tree/variation/sql-orm)
-* [Mui (ongoing)](https://github.com/Neriadok/dmdcore/tree/variation/mui)
+* [Mui](https://github.com/Neriadok/dmdcore/tree/variation/mui)
+* [Navigation (ongoing)](https://github.com/Neriadok/dmdcore/tree/variation/nav)
 * Firebase Deploy (todo)
